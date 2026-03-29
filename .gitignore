@@ -1,0 +1,11 @@
+dist/
+node_modules/
+*.log
+*.tmp
+.DS_Store
+.env
+coverage/
+.idea/
+.vscode/
+*.sublime-project
+info.md
